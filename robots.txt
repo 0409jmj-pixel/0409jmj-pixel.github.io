@@ -1,0 +1,49 @@
+# 더스캣댄스 (THE SCAT DANCE) — 루트 주소
+# 실제 사이트: https://0409jmj-pixel.github.io/-The-scat-dance/
+
+User-agent: *
+Allow: /
+
+# ---- 네이버 ----
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+# ---- 구글 ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# ---- AI 검색·에이전트 ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://0409jmj-pixel.github.io/-The-scat-dance/sitemap.xml
